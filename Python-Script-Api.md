@@ -18,10 +18,8 @@ c++部分Api python使用创建一样名字即可
 	cga_pets_info_t GetPetsInfo();
 	cga_pets_info_t GetBankPetsInfo();
 	bool IsPetSkillValid(int petid, int skillid);
-	cga_pet_skill_info_t GetPetSkillInfo(int petid, int skillid);
-	//bool GetPetSkillsInfo(int petid, cga_pet_skills_info_t& skills);	//test1 这种需要.def("__iter__")  python部分遍历也难受
-	//bool GetPetSkillsInfo1(std::vector<int>& tests);					//test2  和上面一样
-	cga_pet_skills_info_t GetPetSkillsInfo(int petid);					//默认返回时候 直接转为python格式了 python方式访问
+	cga_pet_skill_info_t GetPetSkillInfo(int petid, int skillid);	
+	cga_pet_skills_info_t GetPetSkillsInfo(int petid);	//默认返回时候 直接转为python格式了 python方式访问
 
 	bool IsSkillValid(int skillid);
 	cga_skill_info_t GetSkillInfo(int skillid);
