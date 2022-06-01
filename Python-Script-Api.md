@@ -1,4 +1,6 @@
-c++部分Api python使用创建一样名字即可
+c++部分Api，python调用函数和传参 参考使用一样名字即可
+
+
 	bool IsConnected();
 	void Disconnect();
 	bool Connect(int port);
